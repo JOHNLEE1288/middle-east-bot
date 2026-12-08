@@ -13,10 +13,22 @@ def get_real_date(entry):
     return datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
 # ==========================================
-# 👇 全网最强新闻源矩阵（新增北非阿尔及利亚源）
+# 👇 全网最强新闻源矩阵
 # ==========================================
 FEEDS = [
-    # --- 🌟 新增：阿尔及利亚与北非专属商业源 ---
+    # 🌟 新增：沙特官方政府部门专属定向源 (抓取官方通稿与政策发布)
+    {"url": "https://news.google.com/rss/search?q=site:mof.gov.sa+OR+%22Saudi+Ministry+of+Finance%22+budget+OR+tax&hl=en-US&gl=US&ceid=US:en", "lang": "en"}, # 财政部
+    {"url": "https://news.google.com/rss/search?q=site:mc.gov.sa+OR+%22Saudi+Ministry+of+Commerce%22&hl=en-US&gl=US&ceid=US:en", "lang": "en"}, # 商务部
+    {"url": "https://news.google.com/rss/search?q=site:moenergy.gov.sa+OR+%22Saudi+Ministry+of+Energy%22&hl=en-US&gl=US&ceid=US:en", "lang": "en"}, # 能源部
+    {"url": "https://news.google.com/rss/search?q=site:mot.gov.sa+OR+%22Saudi+Ministry+of+Transport%22+OR+logistics&hl=en-US&gl=US&ceid=US:en", "lang": "en"}, # 交通与物流部
+    {"url": "https://news.google.com/rss/search?q=site:hrsd.gov.sa+OR+site:qiwa.sa+OR+%22Saudi+Ministry+of+Human+Resources%22&hl=en-US&gl=US&ceid=US:en", "lang": "en"}, # 人力资源部/Qiwa
+    {"url": "https://news.google.com/rss/search?q=site:zatca.gov.sa+OR+%22Saudi+ZATCA%22+tax+OR+customs&hl=en-US&gl=US&ceid=US:en", "lang": "en"}, # 天课税务与海关总局
+    {"url": "https://news.google.com/rss/search?q=site:stats.gov.sa+OR+%22Saudi+GAStat%22+economy&hl=en-US&gl=US&ceid=US:en", "lang": "en"}, # 统计总局
+    {"url": "https://news.google.com/rss/search?q=site:mep.gov.sa+OR+%22Saudi+Ministry+of+Economy%22+OR+%22Vision+2030%22&hl=en-US&gl=US&ceid=US:en", "lang": "en"}, # 经济与规划部
+    {"url": "https://news.google.com/rss/search?q=site:pif.gov.sa+OR+%22Saudi+PIF%22+investment&hl=en-US&gl=US&ceid=US:en", "lang": "en"}, # 主权财富基金 PIF
+    {"url": "https://news.google.com/rss/search?q=site:misa.gov.sa+OR+site:modon.gov.sa+OR+site:spark.sa&hl=en-US&gl=US&ceid=US:en", "lang": "en"}, # 投资部/MODON/SPARK
+
+    # --- 阿尔及利亚与北非专属商业源 ---
     {"url": "https://news.google.com/rss/search?q=Algeria+investment+OR+economy+OR+infrastructure+OR+energy&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
     {"url": "https://news.google.com/rss/search?q=Algeria+OR+Algerian+OR+Algiers+business+OR+project+OR+tender&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
     
@@ -65,13 +77,11 @@ FEEDS = [
     {"url": "https://www.aljazeera.net/rss", "lang": "ar"},
     {"url": "https://arabic.cnn.com/rss", "lang": "ar"},
     
-    # 谷歌精准兜底源 (突破无RSS的网站)
+    # 谷歌精准兜底源 (综合商业)
     {"url": "https://news.google.com/rss/search?q=Saudi+Arabia+OR+UAE+OR+Qatar+investment+OR+supply+chain+OR+logistics+-war+-missile&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
     {"url": "https://news.google.com/rss/search?q=Middle+East+business+OR+finance+OR+startup+funding&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
     {"url": "https://news.google.com/rss/search?q=site:zawya.com+projects+OR+tender+OR+contract&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
     {"url": "https://news.google.com/rss/search?q=site:meed.com+project+OR+contract&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
-    {"url": "https://news.google.com/rss/search?q=site:spa.gov.sa+OR+site:wam.ae+OR+site:qna.org.qa+OR+site:kuna.net.kw&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
-    {"url": "https://news.google.com/rss/search?q=site:misa.gov.sa+OR+site:modon.gov.sa+OR+site:spark.sa+OR+site:investuae.com&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
     {"url": "https://news.google.com/rss/search?q=Middle+East+investment+OR+business+site:reuters.com+OR+site:bloomberg.com+OR+site:cnbc.com&hl=en-US&gl=US&ceid=US:en", "lang": "en"}
 ]
 
