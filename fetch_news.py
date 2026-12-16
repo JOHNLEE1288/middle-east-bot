@@ -82,7 +82,28 @@ FEEDS = [
     {"url": "https://news.google.com/rss/search?q=Middle+East+business+OR+finance+OR+startup+funding&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
     {"url": "https://news.google.com/rss/search?q=site:zawya.com+projects+OR+tender+OR+contract&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
     {"url": "https://news.google.com/rss/search?q=site:meed.com+project+OR+contract&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
-    {"url": "https://news.google.com/rss/search?q=Middle+East+investment+OR+business+site:reuters.com+OR+site:bloomberg.com+OR+site:cnbc.com&hl=en-US&gl=US&ceid=US:en", "lang": "en"}
+    {"url": "https://news.google.com/rss/search?q=Middle+East+investment+OR+business+site:reuters.com+OR+site:bloomberg.com+OR+site:cnbc.com&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
+
+    # --- 约旦与 JIEC 专属商业源 (上次新增) ---
+    {"url": "https://news.google.com/rss/search?q=Jordan+investment+OR+industrial+estate+OR+JIEC+OR+ASEZA&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
+    {"url": "https://news.google.com/rss/search?q=Jordan+business+OR+economy+OR+trade+OR+project+OR+tender&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
+    {"url": "https://news.google.com/rss/search?q=site:jiec.com+investment+OR+industrial+estate+OR+incentive&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
+    {"url": "https://news.google.com/rss/search?q=site:petra.gov.jo+JIEC+OR+%22industrial+estate%22+OR+investment&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
+    {"url": "https://news.google.com/rss/search?q=site:jordantimes.com+JIEC+OR+%22industrial+estate%22+OR+investment&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
+    {"url": "https://news.google.com/rss/search?q=%22Jordan+Industrial+Estates%22+OR+JIEC+investment+OR+factory+OR+plant&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
+    {"url": "https://news.google.com/rss/search?q=Jordan+OR+Amman+OR+Zarqa+OR+Irbid+OR+Aqaba+business+OR+factory+OR+manufacturing&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
+    {"url": "https://news.google.com/rss/search?q=Jordan+investment+law+OR+tax+incentive+OR+free+zone+OR+QIZ&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
+
+    # --- 叙利亚专项与重建商业源 (本次新增) ---
+    {"url": "https://www.eureporter.co/world/syria/feed/", "lang": "en"},
+    {"url": "https://www.intellinews.com/feed/", "lang": "en"},
+    {"url": "https://news.google.com/rss/search?q=site:invest.gov.sy+investment+OR+industrial+OR+incentive&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
+    {"url": "https://news.google.com/rss/search?q=site:sia.gov.sy+investment+OR+project&hl=en-US&gl=US&ceid=US:en", "lang": "ar"},
+    {"url": "https://news.google.com/rss/search?q=site:english.enabbaladi.net+economy+OR+investment+OR+reconstruction&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
+    {"url": "https://news.google.com/rss/search?q=Syria+reconstruction+OR+%22industrial+city%22+OR+%22production+line%22+OR+investment+law&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
+    {"url": "https://news.google.com/rss/search?q=Syria+%22free+zone%22+OR+sukuk+OR+%22public+ownership%22+OR+privatization+OR+PPP&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
+    {"url": "https://news.google.com/rss/search?q=Syria+%22Sheikh+Najjar%22+OR+Hassiya+OR+Adra+OR+%22Tartous%22+OR+Aleppo+factory+OR+industrial&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
+    {"url": "https://news.google.com/rss/search?q=Syria+%22reconstruction+trust+fund%22+OR+START+OR+%22World+Bank%22+OR+investment+guarantee&hl=en-US&gl=US&ceid=US:en", "lang": "en"},
 ]
 
 # ==========================================
@@ -91,6 +112,37 @@ FEEDS = [
 BUSINESS_KEYWORDS = [
     # 【0. 北非专属词】
     "algeria", "algerian", "algiers", "north africa", "maghreb",
+
+    # 【0.5 约旦与 JIEC 专属词 (上次新增)】
+    "jordan", "jordanian", "amman", "zarqa", "irbid", "karak", "tafileh", "tafila", "mafraq", "madaba", "salt", "aqaba", "ma'an",
+    "jiec", "jordan industrial estates", "jordan industrial estate", "industrial estate", "industrial city", "industrial park", "industrial zone",
+    "aseza", "aqaba special economic zone", "aqaba development", "development zone", "free zone", "qiz",
+    "al hassan", "al-hassan", "al hussein bin abdullah", "al-hussein", "muwaqar", "mwaqar", "al-mwaqqar",
+    "jordan investment", "jordan investment law", "investment incentive", "tax incentive", "customs exemption",
+    "jordan chamber", "amman chamber", "jordanian businessmen", "jordan export", "jordan import",
+    "jordan manufacturing", "jordan factory", "jordan plant", "jordan project", "jordan tender",
+    "jordan gdp", "jordan inflation", "jordan trade deficit", "jordan job", "jordan employment",
+    "jordan phosphate", "jordan potash", "jordan fertilizer", "jordan pharmaceutical", "jordan textile",
+    "jordan automotive", "jordan ev", "jordan logistics", "jordan warehouse", "jordan cold chain",
+    "jordan startup", "jordan fintech", "jordan digital", "jordan e-commerce",
+
+    # 【0.6 叙利亚与重建专属词 (本次新增)】
+    "syria", "syrian", "damascus", "aleppo", "homs", "latakia", "tartous", "deir ez-zor", "raqqa", "idlib", "daraa", "suwayda", "hasakah", "qamishli",
+    "sheikh najjar", "hassiya", "hasya", "adra", "bab al-hawa", "liramun", "shkayif",
+    "syrian investment authority", "sia", "invest in syria", "syria investment law", "law 114", "investment law 114",
+    "reconstruction", "post-war reconstruction", "economic recovery", "recovery and reconstruction",
+    "reconstruction trust fund", "start fund", "syria recovery", "multi-donor trust fund",
+    "industrial city", "industrial zone", "production line", "factory rehabilitation", "plant rehabilitation",
+    "free zone", "free trade zone", "sez", "special economic zone", "public ownership", "100% foreign ownership",
+    "sukuk", "islamic bond", "privatization", "ppp", "bot", "boo", "epc",
+    "syria sanction", "sanctions relief", "export control", "trade normalization", "banking channel",
+    "syrian pound", "central bank of syria", "cbs", "syria gdp", "syria inflation", "syria trade",
+    "syria telecom", "syrian petroleum", "syria cement", "syria steel", "syria phosphate", "syria textile", "syria pharmaceutical",
+    "syria electricity", "syria water", "syria transport", "syria railway", "syria port", "tartus port", "latakia port",
+    "syria housing", "syria real estate", "damascus financial center", "baramkeh",
+    "syria diaspora", "syrian businessmen", "syria chamber", "syria export", "syria import",
+    "syria startup", "syria fintech", "syria digital", "syria e-commerce", "syria logistics", "syria warehouse",
+
     # 【1. 中东超级项目与主权基金】
     "spark", "modon", "neom", "red sea", "qiddiya", "diriyah", "roshn", "mise", "giga", "riyadh air", "vision 2030", "saudi green initiative", "misa", "pif", "aramco", "sabic", "adnoc", "mubadala", "masdar", "nupco", "stc", "mobily", "zain", "salic", "maaden",
     # 【2. 中东政务、合规、税务与招投标平台专有词】
@@ -123,6 +175,46 @@ WAR_KEYWORDS = [
 bus_pattern = re.compile(r'(' + '|'.join(BUSINESS_KEYWORDS) + r')', re.IGNORECASE)
 war_pattern = re.compile(r'(' + '|'.join(WAR_KEYWORDS) + r')', re.IGNORECASE)
 
+# ==========================================
+# 👇 JIEC 官网无 RSS 时的 HTML 直抓兜底 (保留)
+# ==========================================
+def fetch_jiec_news():
+    out = []
+    urls = [
+        "https://www.jiec.com/en/news/",
+        "https://www.jiec.com/ar/news/"
+    ]
+    for url in urls:
+        try:
+            resp = requests.get(url, timeout=15, headers={"User-Agent": "Mozilla/5.0"})
+            soup = BeautifulSoup(resp.content, "html.parser")
+            for a in soup.find_all("a", href=True):
+                title = clean_text(a.get_text(" ", strip=True))
+                href = a["href"]
+                if not title or len(title) < 12:
+                    continue
+                low_href = href.lower()
+                if any(bad in low_href for bad in ["#", "javascript:", "facebook", "twitter", "linkedin", "youtube", "instagram"]):
+                    continue
+                if not (("/news/" in low_href) or ("news-details" in low_href) or ("article" in low_href) or ("media" in low_href)):
+                    continue
+                if href.startswith("/"):
+                    href = "https://www.jiec.com" + href
+                elif not href.startswith("http"):
+                    continue
+                if war_pattern.search(title):
+                    continue
+                out.append({
+                    "title": title,
+                    "summary": "",
+                    "url": href,
+                    "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+                    "lang": "ar" if "/ar/" in url else "en"
+                })
+        except Exception:
+            pass
+    return out
+
 news_list = []
 for feed_info in FEEDS:
     url = feed_info["url"]
@@ -150,6 +242,11 @@ for feed_info in FEEDS:
             })
     except Exception as ex: 
         pass
+
+# 合并 JIEC 官网直抓结果 (保留)
+jiec_items = fetch_jiec_news()
+if jiec_items:
+    news_list.extend(jiec_items)
 
 seen = set()
 final_news = []
